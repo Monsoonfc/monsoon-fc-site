@@ -507,6 +507,14 @@
       "total_visits": 31,
       "avg_daily": 1,
       "days_tracked": 31
+    },
+    {
+      "date": "2026-12-02",
+      "period_start": "2026-11-02",
+      "period_end": "2026-12-01",
+      "total_visits": 30,
+      "avg_daily": 1,
+      "days_tracked": 30
     }
   ]
 }
