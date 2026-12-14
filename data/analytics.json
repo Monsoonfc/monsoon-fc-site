@@ -1,11 +1,6 @@
 {
   "daily": [
     {
-      "date": "2026-09-15",
-      "total_count": 799,
-      "visits_today": 1
-    },
-    {
       "date": "2026-09-16",
       "total_count": 803,
       "visits_today": 1
@@ -448,6 +443,11 @@
     {
       "date": "2026-12-13",
       "total_count": 1065,
+      "visits_today": 1
+    },
+    {
+      "date": "2026-12-14",
+      "total_count": 1066,
       "visits_today": 1
     }
   ],
